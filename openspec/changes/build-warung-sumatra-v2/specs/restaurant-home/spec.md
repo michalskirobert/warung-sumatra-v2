@@ -14,14 +14,14 @@ Strona główna SHALL udostępniać sześć rozdziałów z prototypu: otwarcie, 
 - **THEN** wszystkie rozdziały są dostępne w logicznej kolejności i żaden długi tekst nie jest przycięty
 
 ### Requirement: Prawdziwe dane i obrazy
-Strona SHALL prezentować dane restauracji oraz oryginalne logo i zdjęcia potraw z wskazanego repozytorium źródłowego; dekoracje SHALL być odróżnialne od fotografii lokalu.
+Strona SHALL prezentować dane i zasoby z `szablon/`, uzupełniając braki wyłącznie oryginalnym logo, zdjęciami potraw i danymi ze wskazanego starego repozytorium; dekoracje SHALL być odróżnialne od fotografii lokalu.
 
 #### Scenario: Oglądanie potraw
 - **WHEN** użytkownik ogląda sekcję specjalności
 - **THEN** fotografia dania pochodzi z oryginalnego zasobu i ma opis zgodny z rzeczywistą zawartością
 
-#### Scenario: Niepotwierdzone godziny
-- **WHEN** godziny otwarcia nie zostały potwierdzone przez restaurację
+#### Scenario: Sprzeczne godziny
+- **WHEN** dostępne pliki źródłowe podają sprzeczne godziny otwarcia
 - **THEN** strona nie podaje konkretnego rozkładu godzin jako aktualnego
 
 ### Requirement: Kontakt i usługi zewnętrzne

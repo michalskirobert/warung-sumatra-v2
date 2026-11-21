@@ -3,13 +3,14 @@
 ## 1. Decyzje i podstawa projektu
 
 - [ ] 1.1 Skonfigurować Tailwind CSS 4 z jedynym technicznym `app/globals.css` zawierającym tylko `@import "tailwindcss"`; sprawdzić w drzewie i buildzie brak ręcznych reguł CSS, SCSS, CSS Modules i arkuszy komponentowych.
-- [ ] 1.2 Potwierdzić z restauracją aktualne godziny, wszystkie ceny, dodatki i alergeny (szczególnie `15` przy Kacang) oraz linki zewnętrzne; zapisać datę i źródło decyzji bez danych prywatnych, a test porównania danych ma wykazać zgodność. Do tego czasu nie publikować kandydata jako aktualnej oferty.
+- [ ] 1.2 Sporządzić mapę pochodzenia danych i zasobów: `szablon/` ma pierwszeństwo, a brakujące pola, zdjęcia dań, logo i linki pochodzą wyłącznie z `michalskirobert/warung-sumatra`. Rozstrzygnąć sprzeczne godziny i alergen `15` przy Kacang przed publikacją tych informacji; test porównania danych ma wykazać zgodność z tą kolejnością źródeł.
 - [ ] 1.3 Ustalić kanoniczną domenę, środowisko preview i zakres języków; sprawdzić zapis decyzji i brak pozornego przełącznika niedostępnych tłumaczeń.
 - [ ] 1.4 Utworzyć aplikację Next.js App Router/TypeScript na najnowszej stabilnej wersji kompatybilnej z Node 26 LTS, z Tailwind CSS 4 i lokalnym lockfile; sprawdzić `node --version`, instalację, `typecheck`, `lint` i build produkcyjny bez błędów.
+- [ ] 1.5 Ustawić wersję aplikacji `1.0.0-beta.1` w źródłach wersji i lockfile, dodać adekwatne informacje wydania dla nowego projektu oraz sprawdzić widoczną wersję, jeśli UI ją pokazuje, przed końcowymi kontrolami. Etap `1.0.0-rc.1` i stabilne `1.0.0` pozostają osobnymi kandydatami wydania po zamknięciu zakresu.
 
 ## 2. Zasoby i wspólny model danych
 
-- [ ] 2.1 Przenieść dane 7 kategorii/52 pozycji, dodatków i alergenów do typowanego źródła aplikacji; test porównuje liczbę i kluczowe ceny/opisy z zatwierdzonym źródłem, wykrywa brak ceny tam, gdzie jest wymagana, oraz nieznane oznaczenia alergenów.
+- [ ] 2.1 Przenieść dane 7 kategorii/52 pozycji, dodatków i alergenów do typowanego źródła aplikacji według pierwszeństwa `szablon/` i starego repozytorium dla braków; test porównuje liczbę i kluczowe ceny/opisy z konkretnymi plikami źródłowymi, wykrywa brak ceny tam, gdzie jest wymagana, oraz nieznane oznaczenia alergenów.
 - [ ] 2.2 Dołączyć oryginalne logo i zdjęcia dań ze starego repozytorium oraz wybrane osobne ilustracje z `szablon/assets/`, nie dodając `szablon/` do Git; sprawdzić pochodzenie, licencje/fonty, brak uszkodzonych odwołań i poprawne opisy obrazów.
 - [ ] 2.3 Wdrożyć współdzielone tokeny palety/typografii i lokalne EB Garamond/Inter w dozwolonym wariancie stylowania; sprawdzić brak CDN runtime, CSS Modules i komponentowych arkuszy oraz porównać próbkę strony z `DESIGN_SYSTEM.md`.
 

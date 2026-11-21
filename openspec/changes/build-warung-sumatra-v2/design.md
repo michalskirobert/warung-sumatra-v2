@@ -2,7 +2,7 @@
 
 ## Context
 
-Repozytorium na gałęzi `feat/1.0.0/interactive-site-v3` (baza lokalny `master` `f4a198a63de7c568fc4aec8d69416ba140379fb1`) zawiera tylko `README.md` i `.gitignore`. Katalog `szablon/` jest nieśledzonym materiałem użytkownika; nie zmieniać go i nie dodawać do Git. Prototyp v3 zawiera sześć sekcji strony głównej, siedem kategorii i 52 pozycje menu, układ drukowany na cztery strony A4, grafiki botaniczne i dokumentację ruchu. `source-data.json` zawiera jeden adres w Poznaniu; stare repozytorium potwierdza ten adres, telefon i linki. Stare `constants.ts` podaje godziny 10–22 codziennie, a `pl.json` 12–22 pn.–sob. i 12–20 w niedzielę. Dane cen i alergenów są historyczne; symbol alergenu `15` w pozycji „Kacang” nie ma objaśnienia na liście 1–13. Prototyp pokazuje także trzy nazwy języków w stopce, ale nie dostarcza kompletnej lokalizacji. Nie przedstawiać tych napisów jako działającego przełącznika.
+Repozytorium na gałęzi `feat/1.0.0/interactive-site-v3` (baza lokalny `master` `f4a198a63de7c568fc4aec8d69416ba140379fb1`) zawiera tylko `README.md` i `.gitignore`. Katalog `szablon/` jest nieśledzonym materiałem użytkownika; nie zmieniać go i nie dodawać do Git. Prototyp v3 zawiera sześć sekcji strony głównej, siedem kategorii i 52 pozycje menu, układ drukowany na cztery strony A4, grafiki botaniczne i dokumentację ruchu. Użytkownik wskazał `szablon/` jako źródło prawdy dla obecnych w nim danych i zasobów, a stare repozytorium jako jedyne źródło braków. `source-data.json` zawiera jeden adres w Poznaniu; stare repozytorium potwierdza ten adres, telefon i linki. Stare `constants.ts` podaje godziny 10–22 codziennie, a `pl.json` 12–22 pn.–sob. i 12–20 w niedzielę. Symbol alergenu `15` w pozycji „Kacang” nie ma objaśnienia na liście 1–13. Prototyp pokazuje także trzy nazwy języków w stopce, ale nie dostarcza kompletnej lokalizacji. Nie przedstawiać tych napisów jako działającego przełącznika.
 
 Źródła: `szablon/README.md`, `DESIGN_SYSTEM.md`, `MOTION_NAVIGATION.md`, `ORIGINAL_ASSETS_MAPPING.md`, `prototype/source-data.json`; [oryginalne stałe](https://github.com/michalskirobert/warung-sumatra/blob/master/src/utils/constants.ts), [polskie treści](https://github.com/michalskirobert/warung-sumatra/blob/master/src/i18n/messages/pl.json). W dokumentacji [Node.js](https://nodejs.org/en/about/previous-releases) linia 26 jest LTS. [Next.js](https://nextjs.org/docs/app/getting-started/css) i [Tailwind](https://tailwindcss.com/docs/installation/framework-guides/nextjs) opisują globalny CSS dla Tailwind 4; [Tailwind Compatibility](https://tailwindcss.com/docs/compatibility) wyklucza Sass jako zalecany preprocesor Tailwind 4.
 
@@ -16,7 +16,7 @@ Repozytorium na gałęzi `feat/1.0.0/interactive-site-v3` (baza lokalny `master`
 
 ### Struktura aplikacji i danych
 
-Next.js App Router + TypeScript. Trasy `/`, `/menu`, `/menu/druk` dzielą typowany, lokalny model menu i dane kontaktowe. Rzuty HTML dla treści i druku po stronie serwera; małe wyspy klienta obsługują wyszukiwarkę, nakładkę nawigacyjną i ruch. Zestaw danych powstaje przez jawne przeniesienie i sprawdzenie `source-data.json` względem starego repozytorium, bez odczytu plików z `szablon/` w runtime. Alternatywa kopiowania wygenerowanego HTML/JS utrwaliłaby duplikację i błędy dostępności prototypu. Dane menu nie są systemem zamówień; dodatki są informacyjne.
+Next.js App Router + TypeScript. Trasy `/`, `/menu`, `/menu/druk` dzielą typowany, lokalny model menu i dane kontaktowe. Rzuty HTML dla treści i druku po stronie serwera; małe wyspy klienta obsługują wyszukiwarkę, nakładkę nawigacyjną i ruch. Dla każdego pola i zasobu najpierw sprawdzić `szablon/`, a tylko brakujące elementy pobrać ze starego repozytorium, zachowując ścieżkę źródła. Nie zastępować wartości z szablonu inną wartością ze starego repozytorium ani nie wymyślać danych; sprzeczności wewnątrz źródeł oznaczyć do decyzji. W runtime aplikacja korzysta z własnego typowanego modelu, bez odczytu `szablon/`. Alternatywa kopiowania wygenerowanego HTML/JS utrwaliłaby duplikację i błędy dostępności prototypu. Dane menu nie są systemem zamówień; dodatki są informacyjne.
 
 ### Styl i zasoby
 
@@ -36,7 +36,7 @@ Developer sprawdza działające strony i interakcje w przeglądarce na 320, 390,
 
 ## Risks / Trade-offs
 
-- [Niezgodne godziny i możliwie nieaktualne ceny/alergeny] → potwierdzenie przez restaurację przed publikacją; do tego czasu neutralne godziny, a ceny/alergeny nie mogą trafić na produkcję.
+- [Niezgodne godziny i nieobjaśniony alergen `15`] → rozstrzygnąć konkretne sprzeczności z właścicielem treści; do tego czasu neutralne godziny i brak nieznanego oznaczenia. Inne ceny i alergeny przenieść według wskazanego przez użytkownika porządku źródeł.
 - [Techniczny plik CSS dla Tailwind 4] → jeden `app/globals.css` wyłącznie z importem Tailwind, bez dodatkowych reguł; każdą potrzebę wyjątku uzgodnić osobno przed wdrożeniem.
 - [Zewnętrzne obrazy/logo nie są jeszcze w repo v2] → pobranie i sprawdzenie źródła w etapie wdrożenia; bez zastępowania ich zdjęciami stockowymi lokalu.
 - [Format A4 przy zmianie treści] → test PDF i porównanie stron po zatwierdzeniu danych; brak obcinania ma pierwszeństwo przed sztywną liczbą stron.
@@ -50,5 +50,15 @@ Nowe repozytorium bez migracji danych. Implementacja i odbiór na gałęzi zadan
 ## Open Questions
 
 - Czy klasy Tailwind wystarczą do wiernego wydruku A4? Zweryfikować na rzeczywistym PDF; ewentualny wyjątek stylowania uzgodnić przed dodaniem reguł.
-- Kto i kiedy potwierdzi aktualne godziny, ceny, alergeny (w tym `15` przy sosie Kacang) i adresy usług? Do potwierdzenia nie publikować tych informacji jako aktualnych.
+- Kto rozstrzygnie sprzeczne godziny i znaczenie alergenu `15` przy sosie Kacang? Do decyzji nie publikować konkretnego rozkładu godzin ani nieznanego oznaczenia.
+
+## Release Assignment
+
+- `release.production_version`: brak — nowe repozytorium nie ma wydanej wersji produkcyjnej.
+- `release.production_ref`: brak — [zdalne repozytorium](https://github.com/michalskirobert/warung-sumatra-v2) jest puste; brak commitów i GitHub Releases w odczycie z 2026-11-21.
+- `release.bump`: initial release (pierwsza wersja produktu, bez porównania semver z istniejącą produkcją).
+- `release.stable_target`: `1.0.0`.
+- `release.dev_target`: `1.0.0-beta.1`.
+- `release.rc_required`: `true` — nowa kompletna strona obejmuje wiele funkcji i wymaga zamrożonego kandydata do końcowych testów przed stabilną publikacją.
+- `release.rationale`: świeży projekt i repozytorium; wersja gałęzi `1.0.0` odpowiada pierwszemu planowanemu wydaniu. Nie ma istniejącego wydania DEV, z którym trzeba łączyć zakres.
 - Jaki będzie kanoniczny adres domeny i środowisko preview? Wymagane przed finalną konfiguracją metadanych i testami zewnętrznych linków.

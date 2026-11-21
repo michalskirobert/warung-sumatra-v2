@@ -7,15 +7,15 @@ Katalog przedstawia pełną ofertę restauracji z czytelnymi cenami, dodatkami i
 ## ADDED Requirements
 
 ### Requirement: Pełna oferta
-Menu SHALL przedstawiać siedem kategorii i wszystkie 52 pozycje z zatwierdzonego źródła danych, wraz z cenami, opisami, dodatkami oraz oznaczeniami alergenów tam, gdzie występują.
+Menu SHALL przedstawiać siedem kategorii i wszystkie 52 pozycje z `szablon/`, a brakujące dane pobierać wyłącznie ze wskazanego starego repozytorium, wraz z cenami, opisami, dodatkami oraz znanymi oznaczeniami alergenów tam, gdzie występują.
 
 #### Scenario: Przeglądanie kategorii
 - **WHEN** użytkownik otworzy pełne menu
 - **THEN** widzi siedem kategorii, pozycje i odpowiadające im dodatki oraz objaśnienie alergenów
 
-#### Scenario: Niepotwierdzone dane
-- **WHEN** ceny lub alergeny nie zostały potwierdzone jako aktualne
-- **THEN** publikacja tych danych pozostaje wstrzymana do decyzji właściciela restauracji
+#### Scenario: Brakujące i sprzeczne dane
+- **WHEN** pole nie występuje w `szablon/` albo oznaczenie alergenu nie ma objaśnienia w źródłach
+- **THEN** brakujące pole pochodzi ze starego repozytorium, a nieznane oznaczenie pozostaje wstrzymane do wyjaśnienia, bez wymyślania wartości
 
 ### Requirement: Wyszukiwanie dań
 Menu SHALL filtrować po nazwie i opisie dania bez rozróżniania wielkości liter i polskich znaków, zachowując możliwość powrotu do pełnej listy.
