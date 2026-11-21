@@ -20,7 +20,7 @@ Next.js App Router + TypeScript. Trasy `/`, `/menu`, `/menu/druk` dzielą typowa
 
 ### Styl i zasoby
 
-Wszystkie widoki komponować z klas Tailwind i tokenów palety/typografii z `DESIGN_SYSTEM.md`; bez CSS Modules i komponentowych arkuszy. **Wybór wersji Tailwind jest bramką przed bootstrapem:** (A) Tailwind 4 i jeden minimalny `app/globals.css` tylko z importem Tailwind, bez ręcznie pisanych reguł; (B) Tailwind 3 i jeden globalny plik SCSS dla dyrektyw Tailwind i koniecznych globalnych reguł. Nie łączyć Sass z Tailwind 4 wbrew jego dokumentacji. Jeżeli wariant A jest zaakceptowany, złożony układ A4 sprawdzić na rzeczywistym wydruku; tylko gdy utility classes nie wystarczą, wrócić z konkretnym wyjątkiem do uzgodnienia. Fonty EB Garamond i Inter hostować lokalnie przez `next/font/local`, zachowując licencje. Fotografie i logo pobrać ze starego repozytorium w etapie implementacji, potwierdzić pochodzenie i wymiary, użyć `next/image` dla obrazów JSX; dekoracje z szablonu zachować jako oddzielne zasoby. Zewnętrzne logotypy sprawdzić pod kątem aktualnych zasad marek.
+Wszystkie widoki komponować z klas Tailwind CSS 4 i tokenów palety/typografii z `DESIGN_SYSTEM.md`. Zgodnie z decyzją użytkownika jedynym plikiem CSS będzie techniczny `app/globals.css` zawierający wyłącznie `@import "tailwindcss"`; bez ręcznie pisanych reguł CSS, SCSS, CSS Modules i arkuszy komponentowych. Złożony układ A4 sprawdzić na rzeczywistym wydruku; tylko gdy utility classes nie wystarczą, wrócić z konkretnym wyjątkiem do uzgodnienia. Fonty EB Garamond i Inter hostować lokalnie przez `next/font/local`, zachowując licencje. Fotografie i logo pobrać ze starego repozytorium w etapie implementacji, potwierdzić pochodzenie i wymiary, użyć `next/image` dla obrazów JSX; dekoracje z szablonu zachować jako oddzielne zasoby. Zewnętrzne logotypy sprawdzić pod kątem aktualnych zasad marek.
 
 ### Ruch i dostępność
 
@@ -37,7 +37,7 @@ Developer sprawdza działające strony i interakcje w przeglądarce na 320, 390,
 ## Risks / Trade-offs
 
 - [Niezgodne godziny i możliwie nieaktualne ceny/alergeny] → potwierdzenie przez restaurację przed publikacją; do tego czasu neutralne godziny, a ceny/alergeny nie mogą trafić na produkcję.
-- [Brak rozstrzygnięcia CSS/Sass/Tailwind] → decyzja użytkownika przed bootstrapem; oba warianty zachowują zasadę braku arkuszy komponentowych.
+- [Techniczny plik CSS dla Tailwind 4] → jeden `app/globals.css` wyłącznie z importem Tailwind, bez dodatkowych reguł; każdą potrzebę wyjątku uzgodnić osobno przed wdrożeniem.
 - [Zewnętrzne obrazy/logo nie są jeszcze w repo v2] → pobranie i sprawdzenie źródła w etapie wdrożenia; bez zastępowania ich zdjęciami stockowymi lokalu.
 - [Format A4 przy zmianie treści] → test PDF i porównanie stron po zatwierdzeniu danych; brak obcinania ma pierwszeństwo przed sztywną liczbą stron.
 - [Ciężkie warstwy i animacje] → ograniczenie JS oraz pomiar CWV na realnym buildzie.
@@ -49,6 +49,6 @@ Nowe repozytorium bez migracji danych. Implementacja i odbiór na gałęzi zadan
 
 ## Open Questions
 
-- Czy zaakceptować wariant A (Tailwind 4 z jedynym technicznym `globals.css`) czy wybrać wariant B (Tailwind 3 z globalnym SCSS)? Decyzja blokuje bootstrap aplikacji.
+- Czy klasy Tailwind wystarczą do wiernego wydruku A4? Zweryfikować na rzeczywistym PDF; ewentualny wyjątek stylowania uzgodnić przed dodaniem reguł.
 - Kto i kiedy potwierdzi aktualne godziny, ceny, alergeny (w tym `15` przy sosie Kacang) i adresy usług? Do potwierdzenia nie publikować tych informacji jako aktualnych.
 - Jaki będzie kanoniczny adres domeny i środowisko preview? Wymagane przed finalną konfiguracją metadanych i testami zewnętrznych linków.

@@ -2,10 +2,10 @@
 
 ## 1. Decyzje i podstawa projektu
 
-- [ ] 1.1 Uzyskać decyzję właściciela zadania: Tailwind 4 z jednym technicznym `globals.css` tylko z `@import "tailwindcss"` albo Tailwind 3 z jednym globalnym SCSS; zapisać wybór w `design.md` i sprawdzić, że konfiguracja builda używa wyłącznie wybranego wariantu.
+- [ ] 1.1 Skonfigurować Tailwind CSS 4 z jedynym technicznym `app/globals.css` zawierającym tylko `@import "tailwindcss"`; sprawdzić w drzewie i buildzie brak ręcznych reguł CSS, SCSS, CSS Modules i arkuszy komponentowych.
 - [ ] 1.2 Potwierdzić z restauracją aktualne godziny, wszystkie ceny, dodatki i alergeny (szczególnie `15` przy Kacang) oraz linki zewnętrzne; zapisać datę i źródło decyzji bez danych prywatnych, a test porównania danych ma wykazać zgodność. Do tego czasu nie publikować kandydata jako aktualnej oferty.
 - [ ] 1.3 Ustalić kanoniczną domenę, środowisko preview i zakres języków; sprawdzić zapis decyzji i brak pozornego przełącznika niedostępnych tłumaczeń.
-- [ ] 1.4 Utworzyć aplikację Next.js App Router/TypeScript na najnowszej stabilnej wersji kompatybilnej z Node 26 LTS, z wybranym Tailwind i lokalnym lockfile; sprawdzić `node --version`, instalację, `typecheck`, `lint` i build produkcyjny bez błędów.
+- [ ] 1.4 Utworzyć aplikację Next.js App Router/TypeScript na najnowszej stabilnej wersji kompatybilnej z Node 26 LTS, z Tailwind CSS 4 i lokalnym lockfile; sprawdzić `node --version`, instalację, `typecheck`, `lint` i build produkcyjny bez błędów.
 
 ## 2. Zasoby i wspólny model danych
 
