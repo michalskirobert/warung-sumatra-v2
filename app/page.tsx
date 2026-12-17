@@ -12,7 +12,7 @@ const restaurant = {
     addressLocality: "Poznań",
     addressCountry: "PL",
   },
-  servesCuisine: "Kuchnia indonezyjska",
+  servesCuisine: "Indonesian",
   sameAs: [
     "https://www.instagram.com/warung_sumatra_since__2014_",
     "https://www.facebook.com/WarungSumatraPoznan",
