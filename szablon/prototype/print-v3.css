@@ -1,0 +1,24 @@
+/* Subtle Minangkabau and botanical print identity: low ink use, preserved readability. */
+body{font-family:"Inter",Arial,sans-serif}
+.paper-page{isolation:isolate;background:#fffcf4}
+.paper-page:before{content:"";position:absolute;top:19mm;right:-13mm;width:89mm;height:109mm;background:url('../assets/svg/botanical/banana-leaves.svg') center/contain no-repeat;opacity:.07;pointer-events:none;z-index:-1;transform:rotate(17deg)}
+.paper-page:after{content:"";position:absolute;bottom:2mm;right:15mm;width:24mm;height:24mm;background:url('../assets/svg/botanical/star-anise.svg') center/contain no-repeat;opacity:.10;pointer-events:none;z-index:-1}
+.paper-page:nth-child(2):before{background-image:url('../assets/svg/botanical/turmeric-galangal.svg');right:-21mm;top:40mm;opacity:.055}
+.paper-page:nth-child(3):before{background-image:url('../assets/svg/botanical/palm-frond.svg');opacity:.06}
+.paper-page:nth-child(4):before{background-image:url('../assets/svg/botanical/frangipani.svg');width:50mm;height:50mm;top:29mm;right:3mm;opacity:.07}
+.paper-brand{border-bottom:.55mm solid #44694C;position:relative;padding-bottom:2mm;align-items:center;z-index:3}
+.paper-brand:after{content:"";position:absolute;width:29mm;height:3mm;bottom:-1.8mm;right:0;background:url('../assets/svg/botanical/minangkabau-tapestry.svg') center/contain no-repeat;opacity:.75}
+.paper-head h1{font-family:"EB Garamond",Georgia,serif;font-size:35pt;line-height:1;letter-spacing:-.04em;font-weight:550;color:#123d2c}
+.paper-kicker{color:#a24d32}
+.paper-section h3,.paper-allergens h3,.paper-wide-heading{font-family:"EB Garamond",Georgia,serif;letter-spacing:-.025em;font-weight:560}
+.paper-section h3{font-size:20pt}
+.paper-allergens h3{font-size:19pt}
+.paper-wide-heading{font-size:18pt}
+.paper-extras h4{font-family:"EB Garamond",Georgia,serif;font-size:13pt;font-weight:580}
+.paper-item-line strong{color:#1e3928}
+.paper-foot{border-top:.3mm solid #8b9e88;position:relative}
+.paper-foot:before{content:"";position:absolute;height:3mm;bottom:7mm;left:0;width:40mm;background:url('../assets/svg/botanical/minangkabau-tapestry.svg') left/contain no-repeat;opacity:.40}
+.paper-page:last-child .paper-allergens{margin-top:5mm;padding-top:3mm}
+.paper-page:last-child .paper-allergen-grid{gap:1.4mm 6mm}
+.paper-page:last-child .paper-contact{margin-top:4mm;padding-top:3mm}
+.paper-page:last-child .paper-contact p{margin:1mm 0 1.2mm}

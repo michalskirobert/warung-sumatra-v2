@@ -10,9 +10,9 @@
 
 ## 2. Zasoby i wspólny model danych
 
-- [ ] 2.1 Przenieść dane 7 kategorii/52 pozycji, dodatków i alergenów do typowanego źródła aplikacji według pierwszeństwa `szablon/` i starego repozytorium dla braków; test porównuje liczbę i kluczowe ceny/opisy z konkretnymi plikami źródłowymi, wykrywa brak ceny tam, gdzie jest wymagana, oraz nieznane oznaczenia alergenów.
+- [x] 2.1 Przenieść dane 7 kategorii/52 pozycji, dodatków i alergenów do typowanego źródła aplikacji według pierwszeństwa `szablon/` i starego repozytorium dla braków; test porównuje liczbę i kluczowe ceny/opisy z konkretnymi plikami źródłowymi, wykrywa brak ceny tam, gdzie jest wymagana, oraz nieznane oznaczenia alergenów.
 - [ ] 2.2 Dołączyć oryginalne logo i zdjęcia dań ze starego repozytorium oraz wybrane osobne ilustracje z `szablon/assets/`, nie dodając `szablon/` do Git; sprawdzić pochodzenie, licencje/fonty, brak uszkodzonych odwołań i poprawne opisy obrazów.
-- [ ] 2.3 Wdrożyć współdzielone tokeny palety/typografii i lokalne EB Garamond/Inter w dozwolonym wariancie stylowania; sprawdzić brak CDN runtime, CSS Modules i komponentowych arkuszy oraz porównać próbkę strony z `DESIGN_SYSTEM.md`.
+- [x] 2.3 Wdrożyć współdzielone tokeny palety/typografii i lokalne EB Garamond/Inter w dozwolonym wariancie stylowania; sprawdzić brak CDN runtime, CSS Modules i komponentowych arkuszy oraz porównać próbkę strony z `DESIGN_SYSTEM.md`.
 
 ## 3. Strona główna i nawigacja
 
@@ -45,3 +45,7 @@
 
 - Po spełnieniu kryteriów i kontroli koordynator synchronizuje oraz archiwizuje OpenSpec, weryfikuje archiwum i aktualizuje kartę planu.
 - Push, merge, wdrożenie i publikacja domeny są osobnym etapem wymagającym przedstawienia konkretnego kandydata i zgody użytkownika.
+
+## Implementation status (2026-12-17)
+
+See [implementation-report.md](implementation-report.md). The implementation exists but runtime and release verification remain open; the change has not been archived.

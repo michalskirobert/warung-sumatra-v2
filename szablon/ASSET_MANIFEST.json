@@ -1,0 +1,274 @@
+{
+  "version": "3.0",
+  "preserved_approved_svg_count": 34,
+  "new_botanical_svg_count": 12,
+  "brand_assets_count": 5,
+  "new_transparent_png_count": 1,
+  "assets": [
+    {
+      "path": "assets/brand/facebook.svg",
+      "bytes": 639,
+      "sha256": "05ff095d153aea5acce74ee463b55389134d79391e0aeef78723cd0a9c739dfd"
+    },
+    {
+      "path": "assets/brand/instagram.svg",
+      "bytes": 2430,
+      "sha256": "b0c202d7accaf2b74d52dca43af5d8af78dcdee92948100c8fc0e692ce4f3da8"
+    },
+    {
+      "path": "assets/brand/pyszne-pl-original.png",
+      "bytes": 794,
+      "sha256": "789977716c6629c17dff1f050d61f33ac32aad050350e66fa11a361024ed7407"
+    },
+    {
+      "path": "assets/brand/ubereats.svg",
+      "bytes": 2429,
+      "sha256": "1cc570b430bc3e26ae269b40511e8666060e037751ce58c4c6e7f504acc17a91"
+    },
+    {
+      "path": "assets/brand/whatsapp.svg",
+      "bytes": 1313,
+      "sha256": "cc73a34660c05ab5bb994fc137e7edf4d346de68e0dd17f6bcd9474d35a16729"
+    },
+    {
+      "path": "assets/illustrations/banana-rainforest-foliage.png",
+      "bytes": 2660060,
+      "sha256": "7661ca45d87d1e940d094ed7d69f66ebda600787568613b18fb033594829a98c"
+    },
+    {
+      "path": "assets/illustrations/sumatra-golden-valley.png",
+      "bytes": 2952925,
+      "sha256": "7ebba16afa7f2aa35ca405503fa1e5ef0d148e13ac5aaeaf9a40ea17eecdec45"
+    },
+    {
+      "path": "assets/svg/botanical/banana-leaves.svg",
+      "bytes": 9846,
+      "sha256": "b88d5e5489d1257158569879a9c8ef629ad72fafede36360c0c635d6ab7d7390"
+    },
+    {
+      "path": "assets/svg/botanical/fern-frond.svg",
+      "bytes": 6941,
+      "sha256": "7a5cfd387dda7f009239039e6f940633aa900a77366b3b0ebb4c33bc31741529"
+    },
+    {
+      "path": "assets/svg/botanical/frangipani.svg",
+      "bytes": 2736,
+      "sha256": "d90aa1da2be2e4bf40f822c6423f1c02b61106c58ed11b08e417c79822370bdc"
+    },
+    {
+      "path": "assets/svg/botanical/lemongrass-bundle.svg",
+      "bytes": 5696,
+      "sha256": "799376fa9e88724d2a7be367e6dc7622d247a471ad35036b954c9f86c7add150"
+    },
+    {
+      "path": "assets/svg/botanical/minangkabau-tapestry.svg",
+      "bytes": 5594,
+      "sha256": "d64ee834eb0ae03d9c247af68f8c19c586cd617ad00cbf21af42318274e85417"
+    },
+    {
+      "path": "assets/svg/botanical/palm-frond.svg",
+      "bytes": 8661,
+      "sha256": "7f26f4016c4478d9d19b18ac0578f6894860935fbc0cfe6de4ee7e764d03f69b"
+    },
+    {
+      "path": "assets/svg/botanical/pepper-vine.svg",
+      "bytes": 6707,
+      "sha256": "c226616f4afbcb38b7b7005bdbcb3a4331b3df90fef2081026d4a0dc4975bddd"
+    },
+    {
+      "path": "assets/svg/botanical/rafflesia-sumatra.svg",
+      "bytes": 10332,
+      "sha256": "ad353c91a654c0ed3d4d83c896352581d94c7abfe8dd549758ff3f1e466df6dc"
+    },
+    {
+      "path": "assets/svg/botanical/rainforest-canopy.svg",
+      "bytes": 5724,
+      "sha256": "e5c09d78cdf8ce10c42eed658a4044af5488dc4267264e3517d04f2428498994"
+    },
+    {
+      "path": "assets/svg/botanical/red-chilies.svg",
+      "bytes": 2849,
+      "sha256": "ff8ec091cf6f3ac339deb9678133672d78c0ea1518cda361325f58b762a95f70"
+    },
+    {
+      "path": "assets/svg/botanical/star-anise.svg",
+      "bytes": 4050,
+      "sha256": "2c103f13669dc8ed3e2150dd039f569e896e8e1adcc90c45c6b45d59768889d8"
+    },
+    {
+      "path": "assets/svg/botanical/turmeric-galangal.svg",
+      "bytes": 3901,
+      "sha256": "3ee596be98e1663a6212f8570d44ed0de1c83187518d054f517b31282b657b6b"
+    },
+    {
+      "path": "assets/svg/decorations/hibiscus-engraving.svg",
+      "bytes": 395,
+      "sha256": "4888be3adbc039f80a0683757de6580e22d9d72b55d16d3008c7345f3db71cce"
+    },
+    {
+      "path": "assets/svg/decorations/leaf-sprig-left.svg",
+      "bytes": 654,
+      "sha256": "bec2cdbab7ec9a1ca465060752f806ec2c657ab6acc258136d09cd3fb431d47b"
+    },
+    {
+      "path": "assets/svg/decorations/minang-batik-divider.svg",
+      "bytes": 1478,
+      "sha256": "89262481e01097bd1c08ab661084fad93e2e52363bb2c8b2e015e2e9879eedb4"
+    },
+    {
+      "path": "assets/svg/decorations/mountain-divider.svg",
+      "bytes": 310,
+      "sha256": "f38a636bb876bea27304a9f246748816928711d0a9069d30bd94f64ae2647c00"
+    },
+    {
+      "path": "assets/svg/decorations/rice-engraving.svg",
+      "bytes": 2658,
+      "sha256": "c2324a7cb61f7c8fc4489e1b2a1091209a79522f343d165fd4929b7be05931e0"
+    },
+    {
+      "path": "assets/svg/decorations/rumah-gadang-roofline.svg",
+      "bytes": 516,
+      "sha256": "8f6ca8d8eaa008c2f6bb2406f852b46b4d24314c7313556b05e84b47e9add0a1"
+    },
+    {
+      "path": "assets/svg/decorations/spice-compass.svg",
+      "bytes": 474,
+      "sha256": "2f6156928db39647cdc43bbb355f06ae9180449ab7c2005f0974f0b0eb399e35"
+    },
+    {
+      "path": "assets/svg/decorations/sumatra-island-graphic.svg",
+      "bytes": 881,
+      "sha256": "5922e649f55e9e5a135963b00042344dc951e3d578fb0f77d72520f75bd24889"
+    },
+    {
+      "path": "assets/svg/decorations/sun-disc.svg",
+      "bytes": 635,
+      "sha256": "429fd55d57436f1863d9684dc43aca6486bedfe06435ae1a03048da2846d8141"
+    },
+    {
+      "path": "assets/svg/icons/arrow-right.svg",
+      "bytes": 220,
+      "sha256": "3508c7e120c58ce181d1ff730ae2c97b5736b421b121283b0d3623213ada0b15"
+    },
+    {
+      "path": "assets/svg/icons/arrow-up-right.svg",
+      "bytes": 220,
+      "sha256": "8431cde5b7017a69ef2f07a5db495ea7eada290e5f1180339a68962233401ebf"
+    },
+    {
+      "path": "assets/svg/icons/chili.svg",
+      "bytes": 277,
+      "sha256": "53b002232be9acf28216edf8717e29d55f24a6c14b937ad3897dff72daf30870"
+    },
+    {
+      "path": "assets/svg/icons/clock.svg",
+      "bytes": 242,
+      "sha256": "fe483422829288c8da9b704568c32865c0c9c19256aecd54b420c136c95bcf70"
+    },
+    {
+      "path": "assets/svg/icons/close.svg",
+      "bytes": 219,
+      "sha256": "59ea89f7acccea9bb0b8f960fbb896099f254019bdd0d4126ba900d232b9aa02"
+    },
+    {
+      "path": "assets/svg/icons/drink.svg",
+      "bytes": 242,
+      "sha256": "acaa46917ed9a8c654111bf49a0b63843faeb983af14b026a8ee60ee5be6d256"
+    },
+    {
+      "path": "assets/svg/icons/facebook-mark.svg",
+      "bytes": 319,
+      "sha256": "679edd5648fc70456ebe3793475ac47299718e45de31cda9cb96e37e565d2a8e"
+    },
+    {
+      "path": "assets/svg/icons/fire.svg",
+      "bytes": 275,
+      "sha256": "36361c5de46dda8615f9cc03650074c9ed4f49009b6a924a93245dfe68201d81"
+    },
+    {
+      "path": "assets/svg/icons/fish.svg",
+      "bytes": 261,
+      "sha256": "a551b4614b9daf0c86d480172485db40e5295c2d7c9f37219438d7f0cf935084"
+    },
+    {
+      "path": "assets/svg/icons/flower.svg",
+      "bytes": 304,
+      "sha256": "ba3e3ba835b1bcf7777d595c6be482776f46c4d0c2e5f507df5807e34bf0ba3e"
+    },
+    {
+      "path": "assets/svg/icons/instagram-mark.svg",
+      "bytes": 320,
+      "sha256": "53c179faac6400a249ce4c3392203116a109e3bfaa3dcc5d7bc853230284d2f8"
+    },
+    {
+      "path": "assets/svg/icons/leaf.svg",
+      "bytes": 257,
+      "sha256": "bc17adec691a92af9ca0b67b73cccf9227d5c1c6fb406944de3b4143e562bc44"
+    },
+    {
+      "path": "assets/svg/icons/map-pin.svg",
+      "bytes": 286,
+      "sha256": "65d8d0470b1e82ced45c45e268200c489fd499adc9ec41c2aa1a12ca13ac225a"
+    },
+    {
+      "path": "assets/svg/icons/menu.svg",
+      "bytes": 222,
+      "sha256": "3b77dceabf52a30186baa07ff71e6a3c7f17651294168ed6806cfce7e746d5ff"
+    },
+    {
+      "path": "assets/svg/icons/noodles.svg",
+      "bytes": 297,
+      "sha256": "849b50303ae61abbdb3b89377c38a89cc401d0bb854bbfa1c320b9a6a82ea043"
+    },
+    {
+      "path": "assets/svg/icons/phone.svg",
+      "bytes": 313,
+      "sha256": "9c5200847e746495c0010662bdb862c1bc88fd9155c0927fe67e1e1d1df0285c"
+    },
+    {
+      "path": "assets/svg/icons/print.svg",
+      "bytes": 319,
+      "sha256": "17b692c2e0d71296c5321a198be2c16791d72290d39d94b332e024522355d239"
+    },
+    {
+      "path": "assets/svg/icons/pyszne-mark.svg",
+      "bytes": 319,
+      "sha256": "427f184feed94b4e51f91352a59b44bc7ba15eb0b84b96988dd45fc4d74b652d"
+    },
+    {
+      "path": "assets/svg/icons/rice.svg",
+      "bytes": 301,
+      "sha256": "4926551458b465ff9348ad6e5c24cd940f372563f231e7af0a768e90cf1852db"
+    },
+    {
+      "path": "assets/svg/icons/search.svg",
+      "bytes": 246,
+      "sha256": "59b1ca83b54ab6c1d23427cee5ab91fa9f7edd408c64407fe44537f15bfcde6d"
+    },
+    {
+      "path": "assets/svg/icons/soup.svg",
+      "bytes": 286,
+      "sha256": "afe28f9f462ace2b3d469307cc67f0cbeab5d198e1c95014973f2775d10cd645"
+    },
+    {
+      "path": "assets/svg/icons/sparkle.svg",
+      "bytes": 241,
+      "sha256": "b46843a0d28d7b675dd1f979c44f9491fe733ecb0bb7c788dbc69a34aa9ea7a8"
+    },
+    {
+      "path": "assets/svg/icons/spice.svg",
+      "bytes": 266,
+      "sha256": "6e3c80ac8bf5a4fe7f83cda94e5e7779c0ed90445e36c8a41feabe06523476a1"
+    },
+    {
+      "path": "assets/svg/icons/ubereats-mark.svg",
+      "bytes": 319,
+      "sha256": "e4600c0cb2fab0a78dc182362df0cd444f9ad83edb2b983c32e5d8eddaaac526"
+    },
+    {
+      "path": "assets/svg/icons/whatsapp-mark.svg",
+      "bytes": 320,
+      "sha256": "ceb37477ed8eea5e829d46aef542b6b6610aa3d3af0fdc03ca0a51a0acb3e742"
+    }
+  ]
+}
