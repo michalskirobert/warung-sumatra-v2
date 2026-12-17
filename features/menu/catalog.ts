@@ -15,9 +15,9 @@ export function normalize(value: string): string {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[łŁ]/g, "l").toLocaleLowerCase("pl").trim();
 }
 
-export function filterCatalog(query: string) {
+export function filterCatalog(query: string, catalog: MenuCategory[] = categories) {
   const normalized = normalize(query);
-  return categories.map((category) => {
+  return catalog.map((category) => {
     const matches = (item: string[]) => !normalized || normalize(item.join(" ")).includes(normalized);
     const categoryMatches = !normalized || normalize([category.title, category.subtitle, category.lead].join(" ")).includes(normalized);
     const items = category.items.filter((item) => categoryMatches || matches(item.filter((value): value is string => Boolean(value))));
@@ -27,8 +27,8 @@ export function filterCatalog(query: string) {
   }).filter((category) => category.items.length || category.displayedExtras.length);
 }
 
-export function getCategory(id: string): MenuCategory {
-  const category = categories.find((entry) => entry.id === id);
+export function getCategory(id: string, catalog: MenuCategory[] = categories): MenuCategory {
+  const category = catalog.find((entry) => entry.id === id);
   if (!category) throw new Error(`Unknown menu category: ${id}`);
   return category;
 }

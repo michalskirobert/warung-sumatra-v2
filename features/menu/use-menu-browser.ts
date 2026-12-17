@@ -1,15 +1,20 @@
 "use client";
 
+import { useT } from "next-i18next/client";
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { MouseEvent } from "react";
 import { flushSync } from "react-dom";
 import { categories, filterCatalog } from "./catalog";
+import { localizeCatalog } from "./localized-catalog";
 
 export function useMenuBrowser() {
+  const { t } = useT();
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(categories[0].id);
   const search = useRef<HTMLInputElement>(null);
-  const groups = useMemo(() => filterCatalog(query), [query]);
+  const catalog = useMemo(() => localizeCatalog(t), [t]);
+  const groups = useMemo(() => filterCatalog(query, catalog), [query, catalog]);
   useEffect(() => {
     const shortcut = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
