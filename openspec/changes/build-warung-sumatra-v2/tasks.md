@@ -37,10 +37,13 @@
 
 ## 5a. Korekty po przeglądzie użytkownika
 
-- [ ] 5a.1 Rozdzielić komponenty do osobnych plików i wydzielić logikę do hooków/modułów feature; zweryfikować typy, lint i działanie menu oraz druku.
+- [x] 5a.1 Rozdzielić komponenty do osobnych plików i wydzielić logikę do hooków/modułów feature; zweryfikować typy, lint i działanie menu oraz druku.
 - [ ] 5a.2 Utrzymać sticky header i indeks menu bez zasłaniania treści, sprawdzić kotwice i zachowanie na mobile.
 - [ ] 5a.3 Zapewnić widoczne fade-up, stagger i płynną paralaksę bez wymuszania zmian layoutu w pętli scrolla; zmierzyć działanie na produkcyjnym buildzie oraz reduced motion.
 - [ ] 5a.4 Dodać next-i18next App Router, komplet zasobów pl/en/id dla strony, menu, druku, SEO oraz a11y; wybór domyślny zgodny z Accept-Language, ręczna zmiana zachowana; przetestować fallback i wszystkie trasy, także bez JS.
+  - [x] 5a.4a Zasoby PL/EN/ID (263 klucze w każdej wersji), lokalizacja wspólnego katalogu, metadanych i etykiet dostępności; zgodność kluczy i danych potwierdzona testami 8/8.
+  - [x] 5a.4b SSR: Accept-Language PL/EN/ID, fallback PL i pierwszeństwo jawnej preferencji cookie na /, /menu oraz /menu/druk; 15/15 testów HTTP na buildzie kandydata.
+  - [ ] 5a.4c Ręczne przełączenie języka, aktualizacja atrybutu lang po nawigacji klienckiej, wizualna kontrola trzech wersji i wydruk A4 w rzeczywistej przeglądarce.
 - [ ] 5a.5 Usunąć ostrzeżenia proporcji obrazów oraz zweryfikować konsolę przeglądarki.
 
 ## 6. Kontrola całego kandydata
@@ -56,4 +59,4 @@
 
 ## Implementation status (2026-12-17)
 
-See [implementation-report.md](implementation-report.md). The implementation exists but runtime and release verification remain open; the change has not been archived.
+See [implementation-report.md](implementation-report.md). The i18n SSR and component separation have passed the recorded checks; visual acceptance, client-side interaction and release verification remain open. The change has not been archived.
