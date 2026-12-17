@@ -11,3 +11,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Project-specific architecture
+
+- One React component per source file. Do not define multiple view components in a single file.
+- Extract non-trivial state, effects, domain logic and data transformations into dedicated feature modules or hooks; keep view components focused on rendering.
+- Use Tailwind CSS utilities and local assets; retain the reference design in szablon/.
+- Internationalization: Polish (pl), English (en), Indonesian (id), selected from browser language preferences by default; explicit user choice overrides detection. Use next-i18next with the App Router, and keep translation resources out of component source. Do not present untranslated locales as complete.
+- Check off OpenSpec tasks as soon as all of their stated acceptance criteria pass; record the exact commit and verification result.

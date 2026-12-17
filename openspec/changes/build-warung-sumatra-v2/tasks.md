@@ -35,6 +35,14 @@
 - [ ] 5.3 Przeprowadzić audyt klawiatury, czytnika, fokusów, kontrastu i powiększenia 200% dla `/`, `/menu`, `/menu/druk`; zapisać wyniki i poprawić wykryte błędy względem WCAG 2.2 AA.
 - [ ] 5.4 Zoptymalizować obrazy przez `next/image`, ładowanie poza pierwszym ekranem i granice client components; pomiar na dokładnym buildzie preview zapisuje LCP, CLS, INP, konfigurację oraz rozmiar JS, z celami LCP ≤ 2,5 s, CLS ≤ 0,1, INP ≤ 200 ms.
 
+## 5a. Korekty po przeglądzie użytkownika
+
+- [ ] 5a.1 Rozdzielić komponenty do osobnych plików i wydzielić logikę do hooków/modułów feature; zweryfikować typy, lint i działanie menu oraz druku.
+- [ ] 5a.2 Utrzymać sticky header i indeks menu bez zasłaniania treści, sprawdzić kotwice i zachowanie na mobile.
+- [ ] 5a.3 Zapewnić widoczne fade-up, stagger i płynną paralaksę bez wymuszania zmian layoutu w pętli scrolla; zmierzyć działanie na produkcyjnym buildzie oraz reduced motion.
+- [ ] 5a.4 Dodać next-i18next App Router, komplet zasobów pl/en/id dla strony, menu, druku, SEO oraz a11y; wybór domyślny zgodny z Accept-Language, ręczna zmiana zachowana; przetestować fallback i wszystkie trasy, także bez JS.
+- [ ] 5a.5 Usunąć ostrzeżenia proporcji obrazów oraz zweryfikować konsolę przeglądarki.
+
 ## 6. Kontrola całego kandydata
 
 - [ ] 6.1 Sprawdzić `typecheck`, `lint`, build oraz testy danych/interakcji na dokładnym stanie drzewa; zapisać komendy, wynik i SHA/stempel builda bez przypisywania wyników innej wersji.

@@ -26,3 +26,9 @@ export function filterCatalog(query: string) {
     return { ...category, items: items.length || !matchingExtras.length ? items : category.items, displayedExtras: categoryMatches || items.length ? extras : matchingExtras };
   }).filter((category) => category.items.length || category.displayedExtras.length);
 }
+
+export function getCategory(id: string): MenuCategory {
+  const category = categories.find((entry) => entry.id === id);
+  if (!category) throw new Error(`Unknown menu category: ${id}`);
+  return category;
+}

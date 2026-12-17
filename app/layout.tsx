@@ -24,5 +24,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pl" className={`${inter.variable} ${garamond.variable}`}><body className="min-h-screen [&_a:focus-visible]:outline-2 [&_button:focus-visible]:outline-2 [&_input:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-offset-4 bg-[#f9f5e9] text-[#17251d] antialiased font-[family-name:var(--font-inter)]"><a href="#main-content" className="sr-only z-50 rounded bg-[#f9f5e9] p-3 text-[#09291c] focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Przejdź do treści</a>{children}</body></html>;
+  return <html lang="pl" className={`${inter.variable} ${garamond.variable} scroll-pt-16 motion-safe:scroll-smooth`}><body className="min-h-screen [&_a:focus-visible]:outline-2 [&_button:focus-visible]:outline-2 [&_input:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-offset-4 bg-[#f9f5e9] text-[#17251d] antialiased font-[family-name:var(--font-inter)]"><a href="#main-content" className="sr-only z-50 rounded bg-[#f9f5e9] p-3 text-[#09291c] focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Przejdź do treści</a>{children}</body></html>;
 }
