@@ -1,10 +1,22 @@
-import { getT } from "../../features/i18n/server";
 import Link from "next/link";
-import source from "../../features/menu/data/menu.json";
-import { Decoration } from "./decoration";
+import Image from "next/image";
+import { getT } from "../../features/i18n/server";
+import { categories, categoryDecorations } from "../../features/menu/catalog";
 import { Reveal } from "../motion/reveal";
 
 export async function MenuCallout() {
   const { t } = await getT();
-  return <section id="odkrywaj" className="relative isolate grid min-h-[80svh] content-center overflow-hidden bg-[#f9f5e9] px-6 py-24 text-[#17251d] sm:px-10 lg:px-16"><Decoration name="rafflesia-sumatra" className="-right-10 -top-14 -z-10 w-72 opacity-10"/><Decoration name="banana-leaves" className="-left-20 -bottom-16 -z-10 w-72 opacity-15"/><Decoration name="minangkabau-tapestry" className="bottom-0 left-1/3 -z-10 w-96 opacity-35"/><div className="mx-auto grid w-full max-w-[1200px] items-center gap-12 md:grid-cols-[.9fr_1.1fr] lg:gap-24"><Reveal><p className="mb-6 text-xs font-semibold tracking-[.2em] text-[#a75238]">{t("callout.eyebrow")}</p><h2 className="font-[family-name:var(--font-eb-garamond)] text-[clamp(3rem,5.6vw,6rem)] leading-[.85] tracking-tight">{t("callout.heading")}<span className="text-[#a75238]">?</span></h2><p className="mt-7 max-w-md leading-7 text-[#48544c]">{t("callout.body")}</p><Link href="/menu" className="mt-7 inline-block rounded-full bg-[#09291c] px-6 py-4 text-sm font-semibold text-white hover:bg-[#174b36]">{t("callout.cta")}</Link><p className="mt-8 text-[10px] tracking-widest text-[#48544c]">{t("callout.note")}</p></Reveal><Reveal delay={110} className="border-t border-[#09291c]/20">{source.menu.map((category,index) => <Link key={category.id} href={`/menu#${category.id}`} className="group flex items-center gap-5 border-b border-[#09291c]/20 py-4 hover:text-[#a75238]"><span className="text-xs tabular-nums text-[#48544c]">0{index+1}</span><span className="flex-1 font-[family-name:var(--font-eb-garamond)] text-3xl leading-none sm:text-4xl">{t(`catalog.${category.id}.title`)}</span><span aria-hidden="true" className="text-xl text-[#a75238]">↗</span></Link>)}</Reveal></div></section>;
+  return (
+    <section id="odkrywaj" className="px-5 pb-16 sm:px-8 lg:px-12 lg:pb-24">
+      <div className="mx-auto max-w-[1180px]">
+        <Reveal className="mb-7 flex flex-wrap items-end justify-between gap-5">
+          <div><p className="mb-3 text-xs font-semibold tracking-wider text-[#a44730]">{t("callout.eyebrow")}</p><h2 className="font-[family-name:var(--font-jakarta)] text-[clamp(2rem,3.8vw,3.65rem)] font-bold leading-tight tracking-[-.055em]">{t("callout.heading")}?</h2><p className="mt-3 max-w-lg text-sm leading-6 text-[#506258]">{t("callout.body")}</p></div>
+          <Link href="/menu" className="inline-flex min-h-12 items-center rounded-full bg-[#19392d] px-6 text-sm font-bold text-white transition-colors hover:bg-[#a44730]">{t("callout.cta")}</Link>
+        </Reveal>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          {categories.map((category, index) => <Reveal key={category.id} delay={Math.min(index, 4) * 55}><Link href={`/menu#${category.id}`} className="group relative isolate flex min-h-32 flex-col justify-end overflow-hidden rounded-2xl border border-[#19392d]/10 bg-white/70 p-4 transition-colors hover:bg-[#e9e9d9] sm:p-5"><Image src={`/design/botanical/${categoryDecorations[category.id]}.svg`} alt="" width={100} height={100} unoptimized className="pointer-events-none absolute -right-2 -top-3 -z-10 h-auto w-24 opacity-75 motion-safe:transition-transform motion-safe:group-hover:-rotate-6" /><span className="mb-2 text-[11px] font-semibold text-[#a44730]">0{index + 1}</span><span className="flex items-end justify-between gap-2 font-[family-name:var(--font-jakarta)] text-base font-bold tracking-tight sm:text-lg">{t(`catalog.${category.id}.title`)}<span aria-hidden="true">↗</span></span></Link></Reveal>)}
+        </div>
+      </div>
+    </section>
+  );
 }

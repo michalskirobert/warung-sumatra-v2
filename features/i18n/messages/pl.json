@@ -261,5 +261,8 @@
   "meta.title": "Warung Sumatra — kuchnia indonezyjska w Poznaniu",
   "meta.description": "Odkryj smaki Sumatry. Poznaj menu Warung Sumatra i odwiedź nas w Poznaniu.",
   "meta.og": "Mała podróż na wielką wyspę. Odkryj smaki Sumatry.",
-  "a11y.skip": "Przejdź do treści"
+  "a11y.skip": "Przejdź do treści",
+  "hero.foodAlt": "Potrawy Warung Sumatra podane na stole",
+  "menu.allCategories": "Wszystkie",
+  "menu.itemsCount": "{{count}} pozycji"
 }

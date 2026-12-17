@@ -261,5 +261,8 @@
   "meta.title": "Warung Sumatra — masakan Indonesia di Poznań",
   "meta.description": "Temukan cita rasa Sumatra. Jelajahi menu Warung Sumatra dan kunjungi kami di Poznań.",
   "meta.og": "Perjalanan kecil ke pulau besar. Temukan cita rasa Sumatra.",
-  "a11y.skip": "Lewati ke konten"
+  "a11y.skip": "Lewati ke konten",
+  "hero.foodAlt": "Hidangan Warung Sumatra yang disajikan di meja",
+  "menu.allCategories": "Semua",
+  "menu.itemsCount": "{{count}} hidangan"
 }

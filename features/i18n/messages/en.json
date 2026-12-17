@@ -261,5 +261,8 @@
   "meta.title": "Warung Sumatra — Indonesian cuisine in Poznań",
   "meta.description": "Discover the flavours of Sumatra. Explore Warung Sumatra's menu and visit us in Poznań.",
   "meta.og": "A little journey to a great island. Discover the flavours of Sumatra.",
-  "a11y.skip": "Skip to content"
+  "a11y.skip": "Skip to content",
+  "hero.foodAlt": "Warung Sumatra dishes served on a table",
+  "menu.allCategories": "All",
+  "menu.itemsCount": "{{count}} items"
 }

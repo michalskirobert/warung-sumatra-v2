@@ -11,7 +11,7 @@ export function useMobileNav() {
   const close = () => { dialog.current?.close(); };
   const restore = () => { setExpanded(false); document.body.style.overflow = previousOverflow.current; if (trigger.current?.getClientRects().length) trigger.current.focus({ preventScroll: true }); };
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 768px)");
+    const mq = window.matchMedia("(min-width: 1024px)");
     const resize = () => { if (mq.matches && dialog.current?.open) dialog.current.close(); };
     mq.addEventListener("change", resize);
     const element = dialog.current;

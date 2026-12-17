@@ -1,14 +1,23 @@
-import { getT } from "../../features/i18n/server";
-import Image from "next/image";
 import Link from "next/link";
-import source from "../../features/menu/data/menu.json";
-import { Decoration } from "./decoration";
+import { getT } from "../../features/i18n/server";
+import { featuredDishes } from "../../features/menu/featured-dishes";
 import { Reveal } from "../motion/reveal";
-
-const photos = [{ name: "Dorada timur", src: "/foods/dorada.jpeg", category: "featured.fish" }, { name: "Kurczak kalasan", src: "/foods/kalaskan.jpeg", category: "featured.chicken" }, { name: "Bakłażan rendang", src: "/foods/bakłażan_rendang.jpeg", category: "featured.plants" }];
+import { FeaturedDishCard } from "./featured-dish-card";
 
 export async function FeaturedDishSection() {
   const { t } = await getT();
-  const dishes = source.menu.find((category) => category.id === "dania")?.items ?? [];
-  return <section id="specjalnosci" className="relative isolate grid min-h-[80svh] content-center overflow-hidden bg-[#09291c] px-6 py-20 text-[#f8f4eb] sm:px-10 lg:px-16"><Decoration name="fern-frond" className="-right-12 -top-10 -z-10 w-64 opacity-25"/><Decoration name="red-chilies" className="-bottom-12 -left-10 -z-10 w-48 opacity-40"/><Decoration name="minangkabau-tapestry" className="bottom-4 right-0 -z-10 w-72 opacity-20"/><div className="mx-auto w-full max-w-[1200px]"><div className="mb-10 flex flex-wrap items-end justify-between gap-5"><Reveal><p className="mb-4 text-xs font-semibold tracking-[.2em] text-[#e5b76a]">{t("featured.eyebrow")}</p><h2 className="font-[family-name:var(--font-eb-garamond)] text-[clamp(2.8rem,5vw,5.6rem)] leading-none tracking-tight">{t("featured.heading")} <em className="font-normal text-[#e5b76a]">{t("featured.emphasis")}</em></h2></Reveal><p className="max-w-xs text-sm leading-7 text-white/75">{t("featured.body")}</p></div><div className="grid gap-8 sm:grid-cols-3 sm:gap-4 lg:grid-cols-[1.2fr_1fr_1fr]">{photos.map((photo,index) => <Reveal key={photo.name} delay={index * 100}><article><div className={`relative overflow-hidden rounded-sm border border-white/15 ${index === 0 ? "aspect-[4/5]" : "aspect-[4/5] sm:aspect-[4/4.55]"}`}><Image src={photo.src} alt={t("featured.photoAlt", { name: t(`catalog.dania.items.${dishes.findIndex((dish) => dish[0] === photo.name)}.name`) })} fill sizes="(max-width: 640px) 90vw, 33vw" className="object-cover"/><span className="absolute left-3 top-3 bg-[#071e17]/75 px-2 py-1 text-[10px] tracking-wider">0{index+1} / SIGNATURE</span></div><div className="mt-4 flex items-end justify-between gap-3"><div><p className="text-[10px] tracking-widest text-[#e5b76a]">{t(photo.category)}</p><h3 className="font-[family-name:var(--font-eb-garamond)] text-3xl leading-tight">{t(`catalog.dania.items.${dishes.findIndex((dish) => dish[0] === photo.name)}.name`)}</h3></div><span className="shrink-0 text-sm font-semibold text-[#e5b76a]">{dishes.find((dish) => dish[0] === photo.name)?.[1]}</span></div></article></Reveal>)}</div><div className="mt-10 flex items-center justify-between"><Link href="/menu#dania" className="border-b border-[#e5b76a] pb-2 text-sm font-semibold text-[#e5b76a]">{t("featured.cta")}</Link><span className="text-xs tracking-widest text-white/70">03 / 06</span></div></div></section>;
+  return (
+    <section id="specjalnosci" className="px-4 py-6 sm:px-8 lg:px-12">
+      <div className="mx-auto max-w-[1440px] rounded-[2rem] bg-[#19392d] px-5 py-10 text-[#f7f5ef] sm:px-9 lg:px-12 lg:py-14">
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-5">
+          <Reveal><p className="mb-3 text-xs font-semibold tracking-[.12em] text-[#e9be78]">{t("featured.eyebrow")}</p><h2 className="font-[family-name:var(--font-jakarta)] text-[clamp(2rem,3.8vw,3.65rem)] font-bold leading-[1.12] tracking-[-.055em]">{t("featured.heading")} <span className="text-[#e9be78]">{t("featured.emphasis")}</span></h2></Reveal>
+          <p className="max-w-sm text-sm leading-6 text-white/75">{t("featured.body")}</p>
+        </div>
+        <div className="grid gap-3 md:grid-cols-3">
+          {featuredDishes.map((dish, index) => <Reveal key={dish.nameKey} delay={index * 80}><FeaturedDishCard image={dish.image} name={t(dish.nameKey)} label={t(dish.label)} price={dish.price} alt={t("featured.photoAlt", { name: t(dish.nameKey) })} /></Reveal>)}
+        </div>
+        <Link href="/menu#dania" className="mt-7 inline-flex min-h-12 items-center rounded-full bg-[#e9be78] px-6 text-sm font-bold text-[#19392d] transition-colors hover:bg-[#f5d69f]">{t("featured.cta")}</Link>
+      </div>
+    </section>
+  );
 }
