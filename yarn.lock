@@ -151,6 +151,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.23.2":
+  version: 7.29.20
+  resolution: "@babel/runtime@npm:7.29.20::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40babel%2Fruntime%2F-%2Fruntime-7.29.20.tgz"
+  checksum: 10c0/33ee4d1d255812ee17f6d8db14a0bcef7a123bb6b28efb239f01b39f6bc2ec5bfc92050b5763e22ab7b46a4a5e4d7143b472f8008c5d558816c268b9ae770cc7
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.29.7":
   version: 7.29.7
   resolution: "@babel/template@npm:7.29.7"
@@ -984,6 +991,17 @@ __metadata:
   version: 1.0.9
   resolution: "@types/estree@npm:1.0.9"
   checksum: 10c0/3ad3286ca2988cd550dafb8f2ad599c8474868e954fa601a36655bdfefd8039f7c714b8c1c7f2ae219ffbd58bd4660e66fa7479a0120fc02d4777057d4865387
+  languageName: node
+  linkType: hard
+
+"@types/hoist-non-react-statics@npm:^3.3.7":
+  version: 3.3.7
+  resolution: "@types/hoist-non-react-statics@npm:3.3.7::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40types%2Fhoist-non-react-statics%2F-%2Fhoist-non-react-statics-3.3.7.tgz"
+  dependencies:
+    hoist-non-react-statics: "npm:^3.3.0"
+  peerDependencies:
+    "@types/react": "*"
+  checksum: 10c0/ed8f4e88338f7d021d0f956adf6089d2a12b2e254a03c05292324f2e986d2376eb9efdb8a4f04596823e8fca88c9d06361d20dab4a2a00dc935fb36ac911de55
   languageName: node
   linkType: hard
 
@@ -2637,6 +2655,43 @@ __metadata:
   languageName: node
   linkType: hard
 
+"hoist-non-react-statics@npm:^3.3.0, hoist-non-react-statics@npm:^3.3.2":
+  version: 3.3.2
+  resolution: "hoist-non-react-statics@npm:3.3.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fhoist-non-react-statics%2F-%2Fhoist-non-react-statics-3.3.2.tgz"
+  dependencies:
+    react-is: "npm:^16.7.0"
+  checksum: 10c0/fe0889169e845d738b59b64badf5e55fa3cf20454f9203d1eb088df322d49d4318df774828e789898dcb280e8a5521bb59b3203385662ca5e9218a6ca5820e74
+  languageName: node
+  linkType: hard
+
+"html-parse-stringify@npm:^4.0.1":
+  version: 4.0.1
+  resolution: "html-parse-stringify@npm:4.0.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fhtml-parse-stringify%2F-%2Fhtml-parse-stringify-4.0.1.tgz"
+  checksum: 10c0/8d7267acbc8b70a50096176e28ba491af89fb31613b6a062bce4b8201b2703fd652bedfbe0db6efe90145379c89524a3319b1b58b8c96a72779b0f49e4c2c180
+  languageName: node
+  linkType: hard
+
+"i18next-resources-to-backend@npm:^1.2.3":
+  version: 1.3.1
+  resolution: "i18next-resources-to-backend@npm:1.3.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fi18next-resources-to-backend%2F-%2Fi18next-resources-to-backend-1.3.1.tgz"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+  checksum: 10c0/afc2f7426a24dc87ef79a8f9e68a942afc28accc92fbc6f5cf12d9249758bc0b47eb5dad4e7a6c864760f3db99fd06c2eb4fac8c378c166d2d0066497f10757f
+  languageName: node
+  linkType: hard
+
+"i18next@npm:27.0.1":
+  version: 27.0.1
+  resolution: "i18next@npm:27.0.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fi18next%2F-%2Fi18next-27.0.1.tgz"
+  peerDependencies:
+    typescript: ^5 || ^6 || ^7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10c0/b30a61d650e854d9b111e8289f870e8f0216438a9ce8e271a9bcabfb972ca57266607111e8157ca9e88ced18fd4653def91c6b867b65ee619bfc62542e739620
+  languageName: node
+  linkType: hard
+
 "ignore@npm:^5.2.0":
   version: 5.3.2
   resolution: "ignore@npm:5.3.2"
@@ -3328,6 +3383,32 @@ __metadata:
   languageName: node
   linkType: hard
 
+"next-i18next@npm:16.5.3":
+  version: 16.5.3
+  resolution: "next-i18next@npm:16.5.3::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fnext-i18next%2F-%2Fnext-i18next-16.5.3.tgz"
+  dependencies:
+    "@types/hoist-non-react-statics": "npm:^3.3.7"
+    hoist-non-react-statics: "npm:^3.3.2"
+    i18next-resources-to-backend: "npm:^1.2.3"
+  peerDependencies:
+    "@types/react": "*"
+    i18next: ">= 23.7.13"
+    i18next-icu: ">= 2.0.0"
+    i18next-mf2: ">= 1.0.0"
+    next: ">= 14.1.0"
+    react: ">= 18.0.0"
+    react-i18next: ">= 14.0.0"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    i18next-icu:
+      optional: true
+    i18next-mf2:
+      optional: true
+  checksum: 10c0/d8ddc36e01f7455d9174e7b66aec2ab2f0c58fc7edb252aae51a008f3b031451c057e1ce78ba05c29bbe31bc2b54e68f3c7cf12bd44f56a7d0e7a46032733568
+  languageName: node
+  linkType: hard
+
 "next@npm:16.4.6":
   version: 16.4.6
   resolution: "next@npm:16.4.6"
@@ -3656,9 +3737,35 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-i18next@npm:18.0.1":
+  version: 18.0.1
+  resolution: "react-i18next@npm:18.0.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Freact-i18next%2F-%2Freact-i18next-18.0.1.tgz"
+  dependencies:
+    html-parse-stringify: "npm:^4.0.1"
+  peerDependencies:
+    "@types/react": "*"
+    i18next: ">= 27.0.1"
+    react: ">= 18.0.0"
+    typescript: ^5 || ^6 || ^7
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    typescript:
+      optional: true
+  checksum: 10c0/a372c17158db33d7deec495dfdff127930334cdc264a931ea942289f25ddbd45e9debb69e986e587db4be8e8eff6ea0a50351b73fd6469be65c1cfa0acde4120
+  languageName: node
+  linkType: hard
+
 "react-is@npm:^16.13.1":
   version: 16.13.1
   resolution: "react-is@npm:16.13.1"
+  checksum: 10c0/33977da7a5f1a287936a0c85639fec6ca74f4f15ef1e59a6bc20338fc73dc69555381e211f7a3529b8150a1f71e4225525b41b60b52965bda53ce7d47377ada1
+  languageName: node
+  linkType: hard
+
+"react-is@npm:^16.7.0":
+  version: 16.13.1
+  resolution: "react-is@npm:16.13.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Freact-is%2F-%2Freact-is-16.13.1.tgz"
   checksum: 10c0/33977da7a5f1a287936a0c85639fec6ca74f4f15ef1e59a6bc20338fc73dc69555381e211f7a3529b8150a1f71e4225525b41b60b52965bda53ce7d47377ada1
   languageName: node
   linkType: hard
@@ -4448,9 +4555,12 @@ __metadata:
     "@types/react-dom": "npm:19.2.3"
     eslint: "npm:9.39.3"
     eslint-config-next: "npm:16.4.6"
+    i18next: "npm:27.0.1"
     next: "npm:16.4.6"
+    next-i18next: "npm:16.5.3"
     react: "npm:19.2.4"
     react-dom: "npm:19.2.4"
+    react-i18next: "npm:18.0.1"
     tailwindcss: "npm:4.3.3"
     typescript: "npm:5.9.3"
   languageName: unknown
